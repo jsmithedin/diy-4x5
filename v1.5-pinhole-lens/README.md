@@ -37,6 +37,8 @@ From [`slot-fit-review.md`](../docs/design-reviews/slot-fit-review.md):
 
 v2's `GGScreen` replaces `FocusScreen`.
 
+Screws, springs and washers for the RetroBack, LensFront and back test: [`HARDWARE.md`](HARDWARE.md).
+
 ## Files
 
 | File | What |

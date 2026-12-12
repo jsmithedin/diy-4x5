@@ -85,6 +85,8 @@ Frame: z is the optical axis (film plane z = 0, lens towards +z), y runs along t
 
 ## Hardware
 
+Full list with which hole each part goes in, thread engagement and spring choice: [`HARDWARE.md`](HARDWARE.md).
+
 - 4 shoulder screws, ISO 7379 4 x 16mm (M3 thread)
 - 4 compression springs, 4.5 to 5mm inside diameter, 7mm or less outside, 14 to 16mm free length
 - 4 M4 washers
