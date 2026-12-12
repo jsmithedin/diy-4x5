@@ -113,6 +113,30 @@ About £9.80 of PETG at £19.36 a kilo. Expect 20 to 30% more with 4 walls and 2
 
 `v2_camera_parts_r2_Elegoo.3mf` was sliced before the screen rework, so its GGScreen is the old one: print the screen from the ground glass project.
 
+## Possible future expansion: LomoGraflok Instax back
+
+Tracked in #17.
+
+Not planned for a long while. Findings from published sources (12 Dec), nothing measured:
+
+- **Back:** the LomoGraflok fixes on with Graflok slider clips. It doesn't slide in like a holder, and it's far too thick for the presser's 2mm lift. Replace the presser and guide frame with a printed Graflok-style frame that has a flat face for the back to seal against. The guide frame is held by 8 M3x12 screws and comes off whole, so this stays open without changing the body.
+- **Flange distance:** the Instax film plane is about 19.4mm behind a holder's film plane. The cap only moves forward from infinity, so it needs a second "Instax cap" with the lensboard sunk 19.4mm into a well. The thread, stop tabs and focus scale stay as they are. The flange ends up about 69mm from the 4x5 film plane, still in front of the funnel. The shutter levers sit at the bottom of the well, so use a cable release.
+- **Coverage:** Instax Wide is 99 x 62mm (about 117mm diagonal, against about 153mm for 4x5), so the 90mm Angulon covers it easily. It acts like a 33mm lens on 35mm film.
+- **Before designing:** get the back in hand and measure the Graflok clip grooves, the sealing face and the real film plane offset.
+
+## Possible future expansion: 4x5 enlarger head
+
+Tracked in #18.
+
+Not planned for a long while. Reasoning only, nothing measured or tested (12 Dec):
+
+- **Reuse the back.** A printed negative carrier shaped like a holder, with the negative between two sheets of glass, would slide into the spring back and seat on the ridge like a holder. That gives a flat negative in a known plane.
+- **Light source:** an even LED panel with a diffuser, in a printed housing behind the carrier. LEDs stay cool, so the negative doesn't buckle.
+- **Extension doesn't carry over.** An 8x10 print from 4x5 (2x) with the 90mm lens puts the lens f(1+1/m) = 135mm from the negative, 45mm beyond infinity, against the cap's 5.7mm. Lens to paper is f(1+m) = 270mm, so negative to paper is about 405mm. Needs a long printed tube or a cheap bellows instead of the cap.
+- **Lens:** the 90mm Angulon would work, but a second-hand 135mm or 150mm enlarging lens is cheap, better corrected up close, and raises the head to a more comfortable height (150mm at 2x: 225mm lens to negative, 75mm beyond infinity, 450mm lens to paper).
+- **Column and baseboard:** buy or salvage them. They need to be rigid, and a printed column won't be.
+- So it's a separate enlarger head that reuses the back and carrier design, not the camera converted.
+
 ## Files
 
 | File | What |
