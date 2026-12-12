@@ -1,0 +1,41 @@
+# Ground glass holder
+
+A ground glass frame shaped like a dark slide. It slides into the v2 back like a holder, you focus under a dark cloth with a loupe through the presser opening, then swap it for a real holder.
+
+The geometry lives in the v2 model as the `GGScreen` and `GGClip` bodies ([`v2-lens/cad/Lens 4x5 v2.sc`](../v2-lens/cad/)). This folder holds its print projects and notes. It replaces v1.5's `FocusScreen`.
+
+## Spec
+
+| | |
+|---|---|
+| Frame | 121 x 200 x 10.7mm: holder width and thickness, 28mm longer than a holder (`scr_ext`) |
+| Grip | 70 x 20mm finger hole in the extension (5mm corner radii), clear of the presser handle; 8mm radius on the grip-end corners |
+| Ridge | Same as a holder's light-trap ridge (`ridge_G`, `ridge_w`, `ridge_h`), 0.5mm radius on top so it rides up the mouth ramp, square sides so it still sits in the groove |
+| Glass | 100.5 x 122mm, 2.5mm thick (both assumed until measured), in a pocket at the back |
+| Matte face | At the film plane: z = 0, 4.9mm from the seat (`T`) |
+| Seat | 0.5mm flat land (`scr_land`) then a 45° chamfer up to the window, so it prints back-down without supports |
+| Window | 96 x 118mm. The glass overlaps it by 2mm at the ends, so it can't tip through if the pocket prints oversize. Costs 1mm of image at each end, on the screen only |
+| Retention | Four `GGClip` turn-buttons: 10mm discs with a flat, M3 countersunk screw into a 2.5mm pilot, sitting 0.8mm below the frame's back |
+| Volume | About 115cm³ |
+
+Prints back-down. Seated, it touches the body and guide frame only at faces, with the ridge in the groove.
+
+## Why it's longer than a holder
+
+It sits outside the body, so the extra length costs nothing in the back. A finger hole is easier to find under a dark cloth than a 15mm edge, and you can't mistake the screen for a loaded holder.
+
+The comparison that led to this, the rounded ridge and the wider glass ledge is in [`docs/design-reviews/gg-holder-comparison.md`](../docs/design-reviews/gg-holder-comparison.md).
+
+## Print
+
+| File | What |
+|---|---|
+| `print/v2_ground_glass_frame_r2_Elegoo.3mf` | Current: reworked screen and 4 clips, 60.7g, 1h39 |
+| `print/v2_ground_glass_frame_r2.3mf` | Raw export of the above |
+| `print/v2_ground_glass_frame.3mf` | First version, before the rework. Superseded |
+
+## Hardware
+
+- Ground glass, 100.5 x 122mm (measure the actual piece)
+- 4 M3x8 countersunk screws for the clips
+- A loupe and a dark cloth
