@@ -8,7 +8,7 @@ Lengths below are worked out from the model: clamped thickness plus about 4mm of
 
 | Qty | Part | Goes in | Thread engaged |
 |---|---|---|---|
-| 4 | M3x12 socket head (ISO 4762) | Wall holes at 63.75mm either side, 7mm from the closed end and 36mm from the body's mouth end. Counterbore 5.9 x 6.7mm deep, 8mm clamped | About 4mm of the 5mm body pilot |
+| 4 | M3x12 socket head (ISO 4762) | Wall holes at 63.75mm either side, 7mm from the closed end and 36mm from the body's mouth end. Counterbore 5.9 x 7.5mm deep, 8mm clamped | About 4mm of the 5mm body pilot |
 | 2 | M3x12 socket head | Ear holes past the mouth, 6mm from the body's mouth end. 8mm ears, plain 3.4mm hole | About 4mm of the 5mm body pilot |
 | 4 | Shoulder screw, ISO 7379, 4mm shoulder x 16mm, M3 thread | Presser posts: through the presser flange (4.3mm holes) into the 6mm-deep pilots in the wall tops | Shoulder seats on the wall top |
 | 4 | Compression spring, see below | Over each shoulder screw, between the presser flange and the head | |

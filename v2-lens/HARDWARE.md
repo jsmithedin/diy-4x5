@@ -4,7 +4,7 @@ Every screw goes straight into a printed pilot (2.7mm, `ins_d`, unless noted). N
 
 | Qty | Part | Goes in | Notes |
 |---|---|---|---|
-| 8 | M3x12 socket head (ISO 4762) | GuideFrame into the body: 4 a side, counterbore 6.5 x 3.5mm, 7.2mm clamped | About 4.8mm into 5mm pilots: nearly bottoms out, so don't add washers |
+| 8 | M3x12 socket head (ISO 4762) | GuideFrame into the body: 4 a side, counterbore 6.5 x 4.3mm, 7.2mm clamped | About 4.8mm into 5mm pilots: nearly bottoms out, so don't add washers |
 | 4 | Shoulder screw, ISO 7379, 4mm shoulder x 16mm, M3 thread | Presser posts: through the presser flange (4.3mm holes) into the 6mm-deep pilots in the guide wall tops | Shoulder seats on the wall top |
 | 4 | Compression spring, see below | Over each shoulder screw, between the presser flange and the head | |
 | 4 | M4 washer | Under each shoulder screw head | |
