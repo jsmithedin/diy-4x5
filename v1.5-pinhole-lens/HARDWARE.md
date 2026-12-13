@@ -4,6 +4,8 @@ Every screw goes straight into a printed pilot (2.7mm, `ins_d`). No heat-set ins
 
 Lengths below are worked out from the model: clamped thickness plus about 4mm of thread, never more than the pilot depth.
 
+The pinhole front uses the same Clamp as v1: screws in [`../v1-pinhole/HARDWARE.md`](../v1-pinhole/HARDWARE.md).
+
 ## RetroBack (replaces the Retainer)
 
 | Qty | Part | Goes in | Thread engaged |
@@ -11,6 +13,7 @@ Lengths below are worked out from the model: clamped thickness plus about 4mm of
 | 4 | M3x12 socket head (ISO 4762) | Wall holes at 63.75mm either side, 7mm from the closed end and 36mm from the body's mouth end. Counterbore 5.9 x 7.5mm deep, 8mm clamped | About 4mm of the 5mm body pilot |
 | 2 | M3x12 socket head | Ear holes past the mouth, 6mm from the body's mouth end. 8mm ears, plain 3.4mm hole | About 4mm of the 5mm body pilot |
 | 4 | Shoulder screw, ISO 7379, 4mm shoulder x 16mm, M3 thread | Presser posts: through the presser flange (4.3mm holes) into the 6mm-deep pilots in the wall tops | Shoulder seats on the wall top |
+| 4 | Alternative: M3x20 socket head (ISO 4762) | Presser posts, in place of the shoulder screws (used on Jamie's RetroBack, since the shoulder screws went to v2) | Wind into the 6mm wall-top pilots until the head stands 16mm above the wall top (about 4mm of thread); the presser slides on the thread in its 4.3mm holes. Don't use M3x16: no thread left at that height |
 | 4 | Compression spring, see below | Over each shoulder screw, between the presser flange and the head | |
 | 4 | M4 washer | Under each shoulder screw head, on top of the spring | |
 | 1 | Flock or 0.5 to 1mm black foam | Under the plate, a frame round the window, all four sides | Light seal between plate and body |

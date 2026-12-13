@@ -4,6 +4,7 @@ The first camera. A fixed-focal-length 4x5 pinhole box that takes standard doubl
 
 - Model: [`cad/Pinhole4x5.sc`](cad/)
 - Slicer projects: [`print/`](print/)
+- Screws for the pinhole clamp: [`HARDWARE.md`](HARDWARE.md)
 
 ## Spec
 
