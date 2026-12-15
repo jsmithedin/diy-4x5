@@ -8,7 +8,7 @@ The geometry lives in the v2 model as the `GGScreen` and `GGClip` bodies ([`v2-l
 
 | | |
 |---|---|
-| Frame | 121 x 200 x 10.7mm: holder width and thickness, 28mm longer than a holder (`scr_ext`) |
+| Frame | 121 x 200 x 11.5mm: holder width and thickness (measured Linhof holder, 12 Dec), 28mm longer than a holder (`scr_ext`) |
 | Grip | 70 x 20mm finger hole in the extension (5mm corner radii), clear of the presser handle; 8mm radius on the grip-end corners |
 | Ridge | Same as a holder's light-trap ridge (`ridge_G`, `ridge_w`, `ridge_h`), 0.5mm radius on top so it rides up the mouth ramp, square sides so it still sits in the groove |
 | Glass | 100.5 x 122mm, 2.5mm thick (both assumed until measured), in a pocket at the back |
@@ -30,8 +30,8 @@ The comparison that led to this, the rounded ridge and the wider glass ledge is 
 
 | File | What |
 |---|---|
-| `print/v2_ground_glass_frame_r2_Elegoo.3mf` | Current: reworked screen and 4 clips, 60.7g, 1h39 |
-| `print/v2_ground_glass_frame_r2.3mf` | Raw export of the above |
+| `print/v2_ground_glass_frame_r3_Elegoo.3mf` | Current: screen and 4 clips re-exported for the measured holder (11.5mm thick, ridge at 139.1mm). Rapid PETG, 0.16mm Optimal, supports off: 58.2g, 1h40 |
+| `print/v2_ground_glass_frame_r2_Elegoo.3mf`, `..._r2.3mf` | Reworked screen, but sized for the old 10.7mm holder guess. Superseded |
 | `print/v2_ground_glass_frame.3mf` | First version, before the rework. Superseded |
 
 ## Hardware

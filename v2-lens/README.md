@@ -46,7 +46,7 @@ Frame: z is the optical axis (film plane z = 0, lens towards +z), y runs along t
 | Body | What | Volume |
 |---|---|---|
 | `Body` | 6mm face plate (98 x 122mm aperture), tapered shell with two flare fins and the funnel, front plate, 94mm thread boss on an 82mm bore, ridge groove, mouth ramp, 8 M3 pilots, sight ribs, stop block with 3 radial 2.5mm pilots, focus index. Two solid webs (`foot_l` 80mm, 3mm chamfer at the front) carry the ¼-20 sockets: 6.6mm hole, 1.5mm floor, nut pocket 11.3mm across flats x 5.8mm (`nut_af`, `nut_t`). Prints back-down | About 244cm³ |
-| `GuideFrame` | Guide walls (8mm wide, 10.7mm tall) and end bar. 8 counterbores for M3x12 into the body, 4 M3 pilots in the wall tops for the posts | |
+| `GuideFrame` | Guide walls (8mm wide, 11.5mm tall) and end bar. 8 counterbores for M3x12 into the body, 4 M3 pilots in the wall tops for the posts | |
 | `Presser` | 5.5mm plate between the guide walls with a 5mm flange over the wall tops, 11.25mm rim round a 98 x 128mm opening, 4 post holes, grip handle at the mouth, entry wedge (3mm over 10mm) | About 50cm³ |
 | `Cap` | 102mm OD (104mm over the knurl), 25mm deep inside, 3mm floor with the Copal 0 hole, baffle tube, two stop tabs, five scale ticks, engraved numbers, knurl, front chamfer. Prints floor-down | About 64cm³ |
 | `GGScreen`, `GGClip` | Ground glass frame and turn-buttons, see [`ground-glass-holder`](../ground-glass-holder/) | About 115cm³ |
@@ -110,10 +110,10 @@ ElegooSlicer, 12 Dec 2026. Centauri Carbon 2, Elegoo Rapid PETG, 0.16mm Optimal,
 |---|---|---|---|---|
 | Thread test (TestBoss_03, TestBoss_04, TestRing) | `v2_thread_test.3mf` | 1 | 42.3g | 1h59 |
 | Back test (4 TestA parts) | `v2_back_test.3mf` | 1 | 41.4g | about 1h30 |
-| Screen frame r2 + 4 clips | `../ground-glass-holder/print/v2_ground_glass_frame_r2_Elegoo.3mf` | 1 | 60.7g | 1h39 |
+| Screen frame r3 + 4 clips | `../ground-glass-holder/print/v2_ground_glass_frame_r3_Elegoo.3mf` | 1 | 58.2g | 1h40 |
 | Camera parts (Body + Cap + clips; GuideFrame; Presser; GGScreen) | `v2_camera_parts_r2_Elegoo.3mf` | 4 | about 363g | about 11h25 |
 | Grip + thumbwheel (15 Dec) | `v2_grip_Elegoo.3mf` | 1 | 41.8g | 1h17 |
-| **Whole project** | | | **about 549g** | **about 17h50** |
+| **Whole project** | | | **about 546g** | **about 17h50** |
 
 About £9.80 of PETG at £19.36 a kilo. Expect 20 to 30% more with 4 walls and 25% infill on the Body and Cap (an estimate, not sliced). With supports switched on as a check, camera parts went from 58g of support to 22g after the body changes; what remains is the sealed funnel voids (don't support them) and a small tree under the bottom tripod hole.
 
