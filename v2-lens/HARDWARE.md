@@ -12,6 +12,8 @@ Every screw goes straight into a printed pilot (2.7mm, `ins_d`, unless noted). N
 | 1 | M3x10 socket head | Focus stop screw, radial, in one of the three stop block holes (2.5mm pilots, 6.5mm deep) | Back it out to take the cap off |
 | 2 | 1/4-20 UNC hex nut, 7/16in across flats, stainless | Nut slots in the bottom and left-side webs | Check across-flats (11.3mm slot) and thickness (5.8mm) before printing |
 | 1 | Arca plate or L-bracket with an anti-twist lip | 1/4-20 sockets | Ideally with a built-in level |
+| 1 | 1/4-20 UNC x 3/4in hex head bolt (7/16in across flats) | Glued head-down into the GripWheel's hex pocket, through the Grip's base into either socket | 5/8in or 3/4in: both run fully through the nut; 7/8in would hit the end of the hole |
+| 1 | Bullseye level, 12mm diameter | Glued into the 12.4 x 5mm pocket in the Grip's top end | Measure it before printing and change `lvl_d`/`lvl_dp` if needed; a taller one stands proud, which is fine |
 
 Plus flocking for the bore, baffle tube and taper, a dark cloth and a loupe.
 

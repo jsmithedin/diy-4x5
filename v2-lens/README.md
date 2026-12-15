@@ -17,7 +17,9 @@ Design complete apart from measurements and test results. Open items are in the 
 ## Decisions
 
 - **No viewfinder.** Handheld: aim by sight ribs on the body, zone focus on the cap's scale. Tripod: slide in the ground glass frame like a holder, focus under a dark cloth with a loupe through the presser opening, then swap for a holder. A cold shoe was tried and dropped: on the top it sat behind the holder in the eyeline.
-- **No bubble levels on the camera.** Every face is taken (sight Vs on the top and right side, flat bracket faces on the bottom and left side, holder mouth and 8mm guide walls at the back, 3mm taper walls), and a pad would bring back a lump. Use the level in the Arca clamp, L-bracket or tripod head. Handheld: level by the sight V and the horizon.
+- **Bubble level on a detachable grip, not on the body.** Every body face is taken (sight Vs, flat bracket faces, holder mouth, 3mm taper walls), so the 12mm bullseye level sits in the top end of the hand grip instead. The grip screws into whichever ¼-20 socket is on the left, so the level is always on top: portrait in the left-side socket; handheld landscape with the camera turned the other way from tripod landscape, so the bottom socket is on the left. On a tripod, take the grip off and use the level in the Arca clamp, L-bracket or tripod head.
+- **Hand grip** (`Grip`, `GripWheel`): 30 x 40 x 110mm, held in the left hand, fingers round the front into the gap beside the taper. A ¼-20 x ¾in hex bolt is glued head-down into the thumbwheel's hex pocket; the wheel sits in a window open at the grip's back, so the thumb turns it. The wheel has 11mm of travel, enough for the bolt to run fully through the nut (tip about 11mm past the face, inside the 6mm clear hole beyond the nut). A 4.6mm diamond-section peg (point down, so it prints without supports) 25mm below the bolt goes into a 5mm hole beside each socket (`PegHoleSide`, `PegHoleBottom`) so the grip can't twist. The holes sit away from the nut slots and don't affect a bracket.
+- **Left-side sight V** (`SightLeft88`, a mirror of the right-side V). In handheld landscape the right-side V ends up underneath, so the left side needs its own. Its rear part is buried in the side web; about the front 60% shows, which still sets the angle.
 - **Focusing: printed rotating cap**, Will Travel style, with a distance scale. The cap is the lensboard. At f/22 the hyperfocal distance is about 3.7m (1.9m to infinity, 0.1mm circle of confusion).
 - **Flange distance: 88mm for now** (`lens_ffd`), from Kolve's Will Travel (FFD88). Schneider's table says 90. **Check before printing the body or cap**: the stop's fine adjustment only covers about ±0.27mm.
 - **Thread hand: right.** Clockwise seen from the front screws the cap on, towards infinity. To focus closer the cap turns anticlockwise seen from the front (clockwise from behind the camera).
@@ -48,8 +50,10 @@ Frame: z is the optical axis (film plane z = 0, lens towards +z), y runs along t
 | `Presser` | 5.5mm plate between the guide walls with a 5mm flange over the wall tops, 11.25mm rim round a 98 x 128mm opening, 4 post holes, grip handle at the mouth, entry wedge (3mm over 10mm) | About 50cm³ |
 | `Cap` | 102mm OD (104mm over the knurl), 25mm deep inside, 3mm floor with the Copal 0 hole, baffle tube, two stop tabs, five scale ticks, engraved numbers, knurl, front chamfer. Prints floor-down | About 64cm³ |
 | `GGScreen`, `GGClip` | Ground glass frame and turn-buttons, see [`ground-glass-holder`](../ground-glass-holder/) | About 115cm³ |
+| `Grip` | 30 x 40 x 110mm hand grip: 10mm round on the front outer edge, 4mm on the back edges (so the wall beside the wheel window reaches the bed), wheel window open at the back, 6.8mm bolt hole through a 5mm base, 14mm access hole on the outside (to drop the bolt in, or a hex key), 12.4 x 5mm bullseye pocket in the top end, anti-twist peg. Prints back-down | About 108cm³ |
+| `GripWheel` | 30mm thumbwheel, 7mm thick, 18 notches, 6.6mm hole, 11.4mm hex pocket 4.2mm deep for the bolt head. Prints flat | About 4cm³ |
 
-**Sight ribs** (1.2mm wide, 0.8mm proud): a V on the top of the taper spanning 56° (the 96mm width) and a V on the right side spanning 67° (the 120mm height). In landscape they swap. Diagonal 81°.
+**Sight ribs** (1.2mm wide, 0.8mm proud): a V on the top of the taper spanning 56° (the 96mm width) and a V on the right side spanning 67° (the 120mm height), mirrored on the left side for handheld landscape. In landscape they swap. Diagonal 81°.
 
 **Fixed-number geometry** (not driven by parameters; rebuild if the taper, cap size or `lens_ffd` changes): the sight-rib sketches (`SightTopSketch88`, `SightSideSketch88`), the stop block outline and holes, the tab outlines and chamfer, the scale ticks and numbers, the flare fins (`Baf1_*`, `Baf2_*`), the funnel cones, the screen's finger hole and its fillet picks, the seat chamfer's top sketch plane.
 
@@ -95,6 +99,7 @@ Full list with which hole each part goes in, thread engagement and spring choice
 - 1 M3x10 screw (focus stop)
 - 2 ¼-20 UNC hex nuts, 7/16in across flats, stainless
 - An Arca plate or L-bracket, ideally with a bubble level
+- Grip: 1 ¼-20 UNC x ¾in hex bolt, 1 bullseye level, 12mm diameter
 - Flocking, a dark cloth, a loupe
 
 ## Print estimates
@@ -107,7 +112,8 @@ ElegooSlicer, 12 Dec 2026. Centauri Carbon 2, Elegoo Rapid PETG, 0.16mm Optimal,
 | Back test (4 TestA parts) | `v2_back_test.3mf` | 1 | 41.4g | about 1h30 |
 | Screen frame r2 + 4 clips | `../ground-glass-holder/print/v2_ground_glass_frame_r2_Elegoo.3mf` | 1 | 60.7g | 1h39 |
 | Camera parts (Body + Cap + clips; GuideFrame; Presser; GGScreen) | `v2_camera_parts_r2_Elegoo.3mf` | 4 | about 363g | about 11h25 |
-| **Whole project** | | | **about 507g** | **about 16h30** |
+| Grip + thumbwheel (15 Dec) | `v2_grip_Elegoo.3mf` | 1 | 41.8g | 1h17 |
+| **Whole project** | | | **about 549g** | **about 17h50** |
 
 About £9.80 of PETG at £19.36 a kilo. Expect 20 to 30% more with 4 walls and 25% infill on the Body and Cap (an estimate, not sliced). With supports switched on as a check, camera parts went from 58g of support to 22g after the body changes; what remains is the sealed funnel voids (don't support them) and a small tree under the bottom tripod hole.
 
