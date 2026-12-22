@@ -43,7 +43,7 @@ Open work is tracked in [GitHub issues](https://github.com/jsmithedin/diy-4x5/is
 
 ## Print settings
 
-Unless a version README says otherwise: Elegoo Rapid PETG, 0.16mm Optimal profile, 2 walls, 15% infill, supports off. The v2 body must never be printed with supports on (see the v2 README for why).
+Unless a version README says otherwise: Elegoo Rapid PETG, 0.16mm Optimal profile, 2 walls, 15% infill, supports off. The v2 body prints without supports.
 
 ## Credits
 

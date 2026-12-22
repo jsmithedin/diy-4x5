@@ -4,12 +4,12 @@ Every screw goes straight into a printed pilot (2.7mm, `ins_d`, unless noted). N
 
 | Qty | Part | Goes in | Notes |
 |---|---|---|---|
-| 8 | M3x12 socket head (ISO 4762) | GuideFrame into the body: 4 a side, counterbore 6.5 x 4.3mm, 7.2mm clamped | About 4.8mm into 5mm pilots: nearly bottoms out, so don't add washers |
+| 6 | M3x12 socket head (ISO 4762) | GuideFrame into the body: 3 a side, counterbore 6.5 x 4.3mm, 7.2mm clamped | About 4.8mm into 5mm pilots: nearly bottoms out, so don't add washers |
 | 4 | Shoulder screw, ISO 7379, 4mm shoulder x 16mm, M3 thread | Presser posts: through the presser flange (4.3mm holes) into the 6mm-deep pilots in the guide wall tops | Shoulder seats on the wall top |
 | 4 | Compression spring, see below | Over each shoulder screw, between the presser flange and the head | |
 | 4 | M4 washer | Under each shoulder screw head | |
 | 4 | M3x8 countersunk (ISO 10642) | GGClip turn-buttons into the GGScreen (2.5mm pilots, 5.5mm deep) | |
-| 1 | M3x10 socket head | Focus stop screw, radial, in one of the three stop block holes (2.5mm pilots, 6.5mm deep) | Back it out to take the cap off |
+| 1 | M3x10 socket head | Focus stop screw, radial, in the stop block hole at 45° (2.5mm pilot, 6.5mm deep) | Back it out to take the cap off |
 | 2 | 1/4-20 UNC hex nut, 7/16in across flats, stainless | Nut slots in the bottom and left-side webs | Check across-flats (11.3mm slot) and thickness (5.8mm) before printing |
 | 1 | Arca plate or L-bracket with an anti-twist lip | 1/4-20 sockets | Ideally with a built-in level |
 | 1 | 1/4-20 UNC x 3/4in hex head bolt (7/16in across flats) | Glued head-down into the GripWheel's hex pocket, through the Grip's base into either socket | 5/8in or 3/4in: both run fully through the nut; 7/8in would hit the end of the hole |
