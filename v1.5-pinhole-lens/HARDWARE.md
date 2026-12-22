@@ -41,7 +41,7 @@ Whichever you pick, it must still have travel left at 9mm compressed.
 |---|---|---|---|
 | 4 | M3x6 socket head | Corner holes, into the body's front bosses. 2mm of plate under the counterbore, 6mm pilots | About 4mm. M3x8 would bottom out |
 
-Shutter is held by its own retaining ring. Focus shims (`FocusShim`) as needed, up to 2mm.
+Shutter is held by its own retaining ring. Focus shims (`FocusShim`, 0.5mm each) as needed, up to 2mm. Start with two (1mm) for Schneider's 90mm FFD; fewer if the lens's real FFD is shorter, more if longer.
 
 ## Back test (`TestRB_Back`, printed 12 Dec)
 
