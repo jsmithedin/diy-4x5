@@ -45,7 +45,7 @@ Frame: z is the optical axis (film plane z = 0, lens towards +z), y runs along t
 
 | Body | What | Volume |
 |---|---|---|
-| `Body` | 6mm face plate (98 x 122mm aperture), tapered shell with one flare fin and the solid funnel, front plate, 94mm thread boss on an 82mm bore, ridge groove, mouth ramp, 6 M3 pilots, sight ribs, stop block with 1 radial 2.5mm pilot, focus index. Two solid webs (`foot_l` 80mm, 3mm chamfer at the front) carry the ¼-20 sockets: 6.6mm hole, 1.5mm floor, nut pocket 11.3mm across flats x 5.8mm (`nut_af`, `nut_t`). Prints back-down | About 288cm³, of which about 47cm³ is infilled funnel |
+| `Body` | 6mm face plate (98 x 122mm aperture), tapered shell with one flare fin and the solid funnel, front plate, 94mm thread boss on an 82mm bore, ridge groove, mouth ramp, 6 M3 pilots, sight ribs, stop block with 1 radial 2.5mm pilot, focus index. Two solid webs (`foot_l` 80mm, 3mm chamfer at the front) carry the ¼-20 sockets: 6.6mm hole, 1.5mm floor, nut pocket 11.3mm across flats x 5.8mm (`nut_af`, `nut_t`). Prints back-down | About 280cm³, of which about 47cm³ is infilled funnel |
 | `GuideFrame` | Guide walls (8mm wide, 11.5mm tall) and end bar. 6 counterbores for M3x12 into the body, 4 M3 pilots in the wall tops for the posts | |
 | `Presser` | 5.5mm plate between the guide walls with a 5mm flange over the wall tops, 11.25mm rim round a 98 x 128mm opening, 4 post holes, grip handle at the mouth, entry wedge (3mm over 10mm) | About 50cm³ |
 | `FocusShim` | 0.5mm shim under the shutter flange, 53mm OD on the Copal 0 thread. Print 4, use 2 to start | |
@@ -60,9 +60,15 @@ Frame: z is the optical axis (film plane z = 0, lens towards +z), y runs along t
 
 **Test pieces:** `TestA_Frame`, `TestA_GuideR`, `TestA_GuideL`, `TestA_Presser` (the 70mm at the mouth); `TestBoss_03`, `TestBoss_04`, `TestRing` (thread test). Keep the `TestA_*` cuts last in the timeline, or they miss later features.
 
-**Clash checks:** presser and guide frame clear when empty; a seated screen frame touches body and guide frame only at faces; cap, baffle tube and tabs clear of the body at infinity.
+**Clash checks:** presser and guide frame clear when empty; a seated screen frame touches body and guide frame only at faces; cap, baffle tube and tabs clear of the body from infinity to 1.5m, and while unscrewing with the stop screw backed out.
 
-**Thread phase:** boss and cap threads are still cosmetic. When they're modelled for real (after the thread test), fix both start angles so the cap reaches infinity with the infinity tab against the stop screw and the infinity tick at the index. If the 30° trapezoidal flanks print badly (their underside is 15° off horizontal), switch to a 45° flank. The thread has two starts, so the cap can go on 4mm too far out and still read infinity (focused at about 2m). Add an alignment mark to the cap rim and front plate with the real threads. Until then, check the gap between cap rim and front plate at infinity: 6mm is right, 10mm is the wrong start.
+**Focus thread:** both threads are modelled, with 45° flanks, 1.25mm deep. `thr_gap` (0.3mm) is the gap between the sloped faces, and the one number to change if the cap is too tight or too loose. `thr_turn` (102.2°) turns the cap's thread so the infinity tab meets the stop screw with the threads centred. Leave it alone unless the cap or body length changes. Changing `thr_gap` doesn't upset it.
+
+**Thread test (22 and 23 Dec):** the first test, a 30° trapezoidal thread, jammed. Its sloped faces had only about 0.1mm between them, less than a layer, and the near-flat undersides sagged. The second, with 45° flanks, turned well at both 0.3 and 0.4mm. 0.3 was picked because it rocks only a little.
+
+**Play at 0.3mm (from the model):** about 0.3mm in and out and 0.3° of rock either way, at both ends of the focus travel. A longer thread wouldn't cut the rock much, since the 94mm diameter sets it. If it matters, grease the thread before changing the gap.
+
+**Fitting the cap:** back the stop screw out. Line the triangle on the side of the cap (`StartMark`, next to the 3.7) up with the index at 12 o'clock, push on and screw clockwise to infinity, then run the stop screw back in. The thread has two starts, so the cap can go on 4mm too far out and still read infinity (focused at about 2m). Check the gap between cap rim and front plate at infinity: 6mm is right, 10mm is the wrong start.
 
 ### The back
 
@@ -77,7 +83,7 @@ Frame: z is the optical axis (film plane z = 0, lens towards +z), y runs along t
 ### The front
 
 - Copal 0 hole: 34.6mm plus clearance. Check against the Compur Rapid's actual rear thread.
-- 8mm per turn: 2-start x 4mm pitch, right-hand, trapezoidal Tr94x4 (2.25mm deep). The Will Travel's is rounded, about 2mm deep.
+- 8mm per turn: 2-start x 4mm pitch, right-hand, 94mm across, 90° V with 45° flanks (1.25mm deep). The Will Travel's is rounded, about 2mm deep.
 
 | Focus | Extension from infinity | Cap rotation |
 |---|---|---|
@@ -109,16 +115,18 @@ ElegooSlicer, 12 Dec 2026. Centauri Carbon 2, Elegoo Rapid PETG, 0.16mm Optimal,
 
 | Set | File | Plates | Filament | Time |
 |---|---|---|---|---|
-| Thread test (TestBoss_03, TestBoss_04, TestRing) | `v2_thread_test.3mf` | 1 | 42.3g | 1h59 |
+| Thread test r2 (0.3 boss, 0.4 boss, ring), sliced 22 Dec with 4 walls | `v2_thread_test_r2.3mf` | 1 | 40g | 1h06 |
 | Back test (4 TestA parts) | `v2_back_test.3mf` | 1 | 41.4g | about 1h30 |
 | Screen frame r3 + 4 clips | `../ground-glass-holder/print/v2_ground_glass_frame_r3_Elegoo.3mf` | 1 | 58.2g | 1h40 |
 | Camera parts (Body + Cap + clips; GuideFrame; Presser; GGScreen) | `v2_camera_parts_r2_Elegoo.3mf` | 4 | about 363g | about 11h25 |
 | Grip + thumbwheel (15 Dec) | `v2_grip_Elegoo.3mf` | 1 | 41.8g | 1h17 |
-| **Whole project** | | | **about 546g** | **about 17h50** |
+| **Whole project** | | | **about 544g** | **about 16h57** |
 
 About £9.80 of PETG at £19.36 a kilo. Expect 20 to 30% more with 4 walls and 25% infill on the Body and Cap (an estimate, not sliced). The body doesn't need supports. These figures are from before the 22 Dec changes, so slice again.
 
-**Don't print the camera-parts files listed here.** Both r2 files have the old 32mm cap and the body before the 22 Dec changes, and the sliced one is sized for the old 10.7mm holder guess. Export the camera parts again once the real threads are modelled. Print the screen from the ground glass project.
+**Print the body and cap from `v2_body_cap_r3.3mf`** (exported 23 Dec from the current model, one plate, body back-down and cap front-down). It's geometry only and not sliced yet, so set 0.16mm, 4 walls, supports off and no brim. There's about 4mm to spare each side of the bed.
+
+**Don't print the older camera-parts files.** Both r2 files have the old 32mm cap and the body before the 22 Dec changes, and the sliced one is sized for the old 10.7mm holder guess. The guide frame and presser still need a fresh export before printing. Print the screen from the ground glass project.
 
 ## Possible future expansion: LomoGraflok Instax back
 
@@ -149,8 +157,10 @@ Not planned for a long while. Reasoning only, nothing measured or tested (12 Dec
 | File | What |
 |---|---|
 | `cad/Lens 4x5 v2.sc` | The model, including the ground glass frame |
-| `print/v2_thread_test.3mf` | Thread test |
+| `print/v2_thread_test_r2.3mf` | Thread test, 45° flanks. Works |
+| `print/v2_thread_test.3mf` | First thread test, trapezoidal. Jams, don't print |
 | `print/v2_back_test.3mf` | Back test |
 | `print/v2_first_prints_Elegoo.3mf` | First prints: tests plus screen and clips |
+| `print/v2_body_cap_r3.3mf` | Body and cap with the real focus thread, not sliced |
 | `print/v2_camera_parts_r2.3mf`, `..._r2_Elegoo.3mf` | Camera parts, after the funnel and chamfers. Out of date, don't print |
 | `print/v2_camera_parts.3mf`, `..._Elegoo.3mf` | Camera parts, before the funnel. Superseded |
