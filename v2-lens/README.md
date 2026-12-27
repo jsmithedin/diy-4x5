@@ -25,6 +25,7 @@ Design complete apart from measurements and test results. Open items are in the 
 - **Thread hand: right.** Clockwise seen from the front screws the cap on, towards infinity. To focus closer the cap turns anticlockwise seen from the front (clockwise from behind the camera).
 - **Focus stop: two tabs on the cap, one radial stop screw on the body.** Tabs on the cap's rear edge, r 49 to 56mm, 11mm deep (4mm behind the rim, 7mm in front), 10° wide, 261° apart the long way round: 258° of travel (infinity to 1.5m) plus the screw. Each tab's outer front edge is chamfered 4.5mm at 45° (`CapTabUnderChamfer`) so the cap prints front-down without supports. A printed stop block on the front face at the upper right (seen from the front), r 57 to 62.5mm, 12mm tall, carries an M3x10 screw pointing in towards the axis; its tip stands in the tabs' path at about r 52.5mm. Back the screw out and the tabs pass, so the cap goes on and off without removing anything. One hole, at 45°: the 0.5mm shims set infinity to within 0.25mm, against about ±0.7mm depth of focus at f/6.8. The tabs were 8mm deep until 22 Dec, when the screw only caught a 1.5mm corner of the infinity tab. A fixed post can't work: the tabs would hit it while the cap screws on.
 - **Infinity at top centre.** Index rib on the front face at 12 o'clock. Scale ticks on the cap's rear band: infinity at the top at infinity, then 7m, 3.7m, 2m and 1.5m at 53°, 101°, 191° and 258°. Numbers (∞, 7, 3.7, 2, 1.5) engraved 0.6mm deep in the side of the cap in front of each tick (`SideNum*`), upright when at the top and read from behind the camera.
+- **Depth of field marks:** pairs of ribs either side of the index, with 8, 11, 16 and 22 engraved behind them, on the top and side faces of the taper where they meet the front plate (`Dof*`). They're at 36°, 49.5°, 72° and 99° (f-number x 0.1mm circle of confusion, at 8mm per turn, so 4.5° per stop number). With the cap set, everything between the two marks for your aperture is sharp: at 3.7m and f/22, infinity sits on one 22 and the other reads about 1.9m. The body carries them because they have to stay put while the cap turns. They stand 1.2mm off the front plate, 0.8mm clear of the cap's tabs at infinity.
 - **Cap grip:** 36 knurl ribs, 1.5 x 1.6mm, 1mm proud (104mm over the ribs, inside the r 52.5mm limit set by the stop screw tip), from 13mm in front of the rim to 1mm short of the front face (12mm long), leaving a smooth band for the numbers. 1mm chamfer on the front edge.
 - **No finger recess round the shutter.** The cap floor is flat and the shutter stands proud, so the levers should clear. Add one later only if they foul.
 - **Light trap at the thread: a baffle tube on the cap.** 80mm OD, 76mm ID, 20mm long, 1mm radial clear of the 82mm bore. Light through the thread has to turn into the gap between tube and bore, run back along it and turn again round the tube's end. Reaches 17mm into the bore at infinity, 11.3mm at the 1.5m stop. Flock the bore and both faces of the tube. A felt ring was rejected: it seals badly on thread crests. No drag needed: the thread climbs about 1.6° per turn, so friction alone stops the cap creeping.
@@ -56,7 +57,7 @@ Frame: z is the optical axis (film plane z = 0, lens towards +z), y runs along t
 
 **Sight ribs** (1.2mm wide, 0.8mm proud): a V on the top of the taper spanning 56° (the 96mm width) and a V on the right side spanning 67° (the 120mm height), mirrored on the left side for handheld landscape. In landscape they swap. Diagonal 81°.
 
-**Fixed-number geometry** (not driven by parameters; rebuild if the taper, cap size or `z_fl` changes): the sight-rib sketches (`SightTopSketch88`, `SightSideSketch88`), the stop block outline and holes, the tab outlines and chamfer, the scale ticks and side numbers, the knurl's rear end (z 76), the flare fin (`Baf1_*`), the funnel cones, the screen's finger hole and its fillet picks, the seat chamfer's top sketch plane.
+**Fixed-number geometry** (not driven by parameters; rebuild if the taper, cap size or `z_fl` changes): the sight-rib sketches (`SightTopSketch88`, `SightSideSketch88`), the stop block outline and holes, the tab outlines and chamfer, the scale ticks and side numbers, the depth of field marks and their numbers (`Dof*`), the knurl's rear end (z 76), the flare fin (`Baf1_*`), the funnel cones, the screen's finger hole and its fillet picks, the seat chamfer's top sketch plane.
 
 **Test pieces:** `TestA_Frame`, `TestA_GuideR`, `TestA_GuideL`, `TestA_Presser` (the 70mm at the mouth); `TestBoss_03`, `TestBoss_04`, `TestRing` (thread test). Keep the `TestA_*` cuts last in the timeline, or they miss later features.
 
@@ -82,7 +83,7 @@ Frame: z is the optical axis (film plane z = 0, lens towards +z), y runs along t
 
 ### The front
 
-- Copal 0 hole: 34.6mm plus clearance. Check against the Compur Rapid's actual rear thread.
+- Shutter hole: 35.0mm (`sh_bore` 34.6 plus `bore_fit` 0.4), the same as the v1.5 lens front, which the Compur Rapid fits. It was 34.8mm until 23 Dec. The cap floor is 3mm thick, also the same as v1.5.
 - 8mm per turn: 2-start x 4mm pitch, right-hand, 94mm across, 90° V with 45° flanks (1.25mm deep). The Will Travel's is rounded, about 2mm deep.
 
 | Focus | Extension from infinity | Cap rotation |
@@ -124,9 +125,11 @@ ElegooSlicer, 12 Dec 2026. Centauri Carbon 2, Elegoo Rapid PETG, 0.16mm Optimal,
 
 About £9.80 of PETG at £19.36 a kilo. Expect 20 to 30% more with 4 walls and 25% infill on the Body and Cap (an estimate, not sliced). The body doesn't need supports. These figures are from before the 22 Dec changes, so slice again.
 
-**Print the body and cap from `v2_body_cap_r3.3mf`** (exported 23 Dec from the current model, one plate, body back-down and cap front-down). It's geometry only and not sliced yet, so set 0.16mm, 4 walls, supports off and no brim. There's about 4mm to spare each side of the bed.
+**Print the body and cap from `v2_body_cap_r4.3mf`** (exported 27 Dec with the depth of field marks, one plate, body back-down and cap front-down). It's geometry only and not sliced yet, so set 0.16mm, 4 walls, supports off and no brim. There's about 4mm to spare each side of the bed.
 
-**Don't print the older camera-parts files.** Both r2 files have the old 32mm cap and the body before the 22 Dec changes, and the sliced one is sized for the old 10.7mm holder guess. The guide frame and presser still need a fresh export before printing. Print the screen from the ground glass project.
+**Guide frame, shims and presser** (also exported 23 Dec, geometry only, same settings): `v2_guide_frame_shims_r3.3mf` has the guide frame, body side down, and four focus shims. `v2_presser_r3.3mf` has the presser, back face down.
+
+**Don't print the older camera-parts files.** Both r2 files have the old 32mm cap and the body before the 22 Dec changes, and the sliced one is sized for the old 10.7mm holder guess. Print the screen from the ground glass project.
 
 ## Possible future expansion: LomoGraflok Instax back
 
@@ -161,6 +164,9 @@ Not planned for a long while. Reasoning only, nothing measured or tested (12 Dec
 | `print/v2_thread_test.3mf` | First thread test, trapezoidal. Jams, don't print |
 | `print/v2_back_test.3mf` | Back test |
 | `print/v2_first_prints_Elegoo.3mf` | First prints: tests plus screen and clips |
-| `print/v2_body_cap_r3.3mf` | Body and cap with the real focus thread, not sliced |
+| `print/v2_body_cap_r4.3mf` | Body and cap with the real focus thread and depth of field marks, not sliced |
+| `print/v2_body_cap_r3.3mf` | The same without the depth of field marks. Superseded |
+| `print/v2_guide_frame_shims_r3.3mf` | Guide frame and four focus shims, not sliced |
+| `print/v2_presser_r3.3mf` | Presser, not sliced |
 | `print/v2_camera_parts_r2.3mf`, `..._r2_Elegoo.3mf` | Camera parts, after the funnel and chamfers. Out of date, don't print |
 | `print/v2_camera_parts.3mf`, `..._Elegoo.3mf` | Camera parts, before the funnel. Superseded |
