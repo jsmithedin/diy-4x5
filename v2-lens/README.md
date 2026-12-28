@@ -34,7 +34,7 @@ Design complete apart from measurements and test results. Open items are in the 
 - **45° funnel under the front plate.** The flat ring where the taper met the 82mm bore at z 54 was a cantilevered ceiling up to 30mm wide in the corners. Now the inside runs at 45° from the bore edge (r 41mm at z 54) out to the walls (`FunnelOuter`, `FunnelInner`, trimmed by `FunnelTrim`, joined by `JoinFunnel`), and `ReBore` re-cuts the bore. It's solid between the funnel and the taper wall, so the slicer infills it. Until 22 Dec it was a 2mm shell with a sealed 46.6cm³ void behind it, which is why older notes say never to print the body with supports on. That no longer applies. The funnel's inner surface is at least 7.7mm outside the light cone at every height.
 - **Ground glass frame:** see [`ground-glass-holder`](../ground-glass-holder/).
 - **Longer thread than the Will Travel:** boss 26mm long, cap 26mm deep. About 20mm engaged at infinity, 14mm at the 1.5m stop.
-- **Mounting: ¼-20 sockets, not printed Arca feet.** A trapped ¼-20 nut in the bottom web (portrait) and the left-side web (landscape), in side-entry slots. Use a bought Arca plate or an L-bracket with an anti-twist lip, slid in the clamp to balance the lens. Bottom and left side are flat and flush with the back frame. The nut slot ceilings are 5.8mm bridges and print as they are. (Printed Arca feet were tried and rejected as ugly.)
+- **Mounting: ¼-20 sockets, not printed Arca feet.** A trapped ¼-20 nut in the bottom web (portrait) and the left-side web (landscape), in side-entry slots. The bottom slot opens into a 13mm pocket in the back frame, so the nut drops in from the front and slides along to the hole; up to r5 the frame blocked that slot and no nut could go in. Use a bought Arca plate or an L-bracket with an anti-twist lip, slid in the clamp to balance the lens. Bottom and left side are flat and flush with the back frame. The nut slot ceilings are 5.8mm bridges and print as they are. (Printed Arca feet were tried and rejected as ugly.)
 - **Taper:** 112 x 136mm at the back to 104 x 110mm at the front over 46mm at FFD 88 (long sides about 16°, short sides 5°).
 - **Back: spring presser plate.** A plain plate on four spring-loaded shoulder screws presses the holder (or the screen frame) onto the seat. The fixed slot from v1 was rejected: its square detent wall can't release the holder.
 - **No heat-set inserts.** Everything is assembled once, so M3 screws go straight into printed pilots (`ins_d` 2.7mm). Inserts or nuts later only if a hole strips.
@@ -126,9 +126,9 @@ ElegooSlicer, 12 Dec 2026. Centauri Carbon 2, Elegoo Rapid PETG, 0.16mm Optimal,
 
 About £9.80 of PETG at £19.36 a kilo. Expect 20 to 30% more with 4 walls and 25% infill on the Body and Cap (an estimate, not sliced). The body doesn't need supports. These figures are from before the 22 Dec changes, so slice again.
 
-**Print the body from `v2_body_r5_ready.3mf`** (27 Dec, with the depth of field marks and lettering): the body alone, back-down, set up for ElegooSlicer with 0.16mm layers, 4 walls, inner/outer/inner wall order, 60mm/s outer walls, no supports or brim, and the seam painted down a bottom edge of the taper. Press Slice plate after opening it. About 210g and 6h48.
+**The printed body is `v2_body_r5_ready.3mf`** (printed 28 Dec, with the depth of field marks and lettering). Its bottom nut slot is blocked, so only the left-side socket takes a nut. For a reprint, use `v2_body_r6.3mf`, which fixes that: geometry only, not sliced yet, same settings. The r5 project is the body alone, back-down, set up for ElegooSlicer with 0.16mm layers, 4 walls, inner/outer/inner wall order, 60mm/s outer walls, no supports or brim, and the seam painted down a bottom edge of the taper. Press Slice plate after opening it. About 210g and 6h48.
 
-The cap prints separately, front-down, so the body doesn't get a band where the cap finishes. Use `v2_cap_r6.3mf`: geometry only, not sliced yet, same settings. The cap in `v2_body_cap_r5.3mf` and older still has raised ticks.
+The cap prints separately, front-down, so the body doesn't get a band where the cap finishes. Use `v2_cap_r6_ready.3mf`, set up for ElegooSlicer with the same settings (printed 28 Dec, about 70g and 2h23). The cap in `v2_body_cap_r5.3mf` and older still has raised ticks.
 
 **Guide frame, shims and presser** (also exported 23 Dec, geometry only, same settings): `v2_guide_frame_shims_r3.3mf` has the guide frame, body side down, and four focus shims. `v2_presser_r3.3mf` has the presser, back face down.
 
@@ -167,9 +167,11 @@ Not planned for a long while. Reasoning only, nothing measured or tested (12 Dec
 | `print/v2_thread_test.3mf` | First thread test, trapezoidal. Jams, don't print |
 | `print/v2_back_test.3mf` | Back test |
 | `print/v2_first_prints_Elegoo.3mf` | First prints: tests plus screen and clips |
-| `print/v2_body_r5_ready.3mf` | Body with the lettering, set up for ElegooSlicer |
+| `print/v2_body_r6.3mf` | Body with the bottom nut slot fixed, geometry only. Use this for a reprint |
+| `print/v2_body_r5_ready.3mf` | Body with the lettering, set up for ElegooSlicer. As printed; bottom nut slot blocked |
+| `print/v2_cap_r6_ready.3mf` | Cap with engraved ticks, set up for ElegooSlicer. As printed |
 | `print/v2_cap_r6.3mf` | Cap with engraved ticks, geometry only |
-| `print/v2_body_cap_r5.3mf` | Body and cap, geometry only: real focus thread, depth of field marks and lettering. The body is current, the cap is superseded by r6 |
+| `print/v2_body_cap_r5.3mf` | Body and cap, geometry only: real focus thread, depth of field marks and lettering. Both superseded by r6 |
 | `print/v2_body_cap_r4.3mf` | The same without the lettering. Superseded |
 | `print/v2_body_cap_r3.3mf` | As r4, without the depth of field marks. Superseded |
 | `print/v2_guide_frame_shims_r3.3mf` | Guide frame and four focus shims, not sliced |
