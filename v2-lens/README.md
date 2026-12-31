@@ -120,7 +120,7 @@ ElegooSlicer, 12 Dec 2026. Centauri Carbon 2, Elegoo Rapid PETG, 0.16mm Optimal,
 | Thread test r2 (0.3 boss, 0.4 boss, ring), sliced 22 Dec with 4 walls | `v2_thread_test_r2.3mf` | 1 | 40g | 1h06 |
 | Back test (4 TestA parts) | `v2_back_test.3mf` | 1 | 41.4g | about 1h30 |
 | Screen frame r3 + 4 clips | `../ground-glass-holder/print/v2_ground_glass_frame_r3_Elegoo.3mf` | 1 | 58.2g | 1h40 |
-| Camera parts (Body + Cap + clips; GuideFrame; Presser; GGScreen) | `v2_camera_parts_r2_Elegoo.3mf` | 4 | about 363g | about 11h25 |
+| Camera parts (Body + Cap + clips; GuideFrame; Presser; GGScreen) | `v2_camera_parts_r2_Elegoo.3mf` (deleted, in git history) | 4 | about 363g | about 11h25 |
 | Grip + thumbwheel (15 Dec) | `v2_grip_Elegoo.3mf` | 1 | 41.8g | 1h17 |
 | **Whole project** | | | **about 544g** | **about 16h57** |
 
@@ -132,7 +132,7 @@ The cap prints separately, front-down, so the body doesn't get a band where the 
 
 **Guide frame, shims and presser** (also exported 23 Dec, geometry only, same settings): `v2_guide_frame_shims_r3.3mf` has the guide frame, body side down, and four focus shims. `v2_presser_r3.3mf` has the presser, back face down.
 
-**Don't print the older camera-parts files.** Both r2 files have the old 32mm cap and the body before the 22 Dec changes, and the sliced one is sized for the old 10.7mm holder guess. Print the screen from the ground glass project.
+**Don't print `v2_camera_parts_r2.3mf`.** It has the old 32mm cap and the body before the 22 Dec changes. Print the screen from the ground glass project.
 
 ## Possible future expansion: LomoGraflok Instax back
 
@@ -176,5 +176,4 @@ Not planned for a long while. Reasoning only, nothing measured or tested (12 Dec
 | `print/v2_body_cap_r3.3mf` | As r4, without the depth of field marks. Superseded |
 | `print/v2_guide_frame_shims_r3.3mf` | Guide frame and four focus shims, not sliced |
 | `print/v2_presser_r3.3mf` | Presser, not sliced |
-| `print/v2_camera_parts_r2.3mf`, `..._r2_Elegoo.3mf` | Camera parts, after the funnel and chamfers. Out of date, don't print |
-| `print/v2_camera_parts.3mf`, `..._Elegoo.3mf` | Camera parts, before the funnel. Superseded |
+| `print/v2_camera_parts_r2.3mf` | Camera parts, after the funnel and chamfers. Out of date, don't print |

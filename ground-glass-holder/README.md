@@ -30,10 +30,8 @@ The comparison that led to this, the rounded ridge and the wider glass ledge is 
 
 | File | What |
 |---|---|
-| `GGScreen_r4.stl`, `GGClip_r4.stl` (in `~/stuff/v2grip`, not yet sliced) | Next: pocket and clips fitted to the measured glass (100 x 122 x 1.8mm). Slice as r4 |
-| `print/v2_ground_glass_frame_r3_Elegoo.3mf` | Screen and 4 clips re-exported for the measured holder (11.5mm thick, ridge at 139.1mm). Rapid PETG, 0.16mm Optimal, supports off: 58.2g, 1h40 |
-| `print/v2_ground_glass_frame_r2_Elegoo.3mf`, `..._r2.3mf` | Reworked screen, but sized for the old 10.7mm holder guess. Superseded |
-| `print/v2_ground_glass_frame.3mf` | First version, before the rework. Superseded |
+| `print/v2_ground_glass_frame_r4_Elegoo.3mf` | Use this. Pocket and clips fitted to the measured glass (100 x 122 x 1.8mm). Printed 17 Dec in black PLA, 0.16mm Optimal, supports off |
+| `print/v2_ground_glass_frame_r3_Elegoo.3mf` | Screen and 4 clips re-exported for the measured holder (11.5mm thick, ridge at 139.1mm). Rapid PETG, 0.16mm Optimal, supports off: 58.2g, 1h40. Superseded by r4: sized for 2.5mm glass |
 
 ## Hardware
 
